@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Publica um vídeo do imobviral no YouTube INEMA TDS (lives1) pelo yt-pubx e manda SEMPRE ao bot v3 (com o link).
+# Publica um vídeo do imobviral no YouTube ARCKHÉ AI (lives1) pelo yt-pubx e manda SEMPRE ao bot v3 (com o link).
 # uso: auto/publicar.sh <video.mp4> <pasta-da-edicao> <rotulo> [extra-da-legenda]
 #   título = 1ª linha de <ed>/legenda.txt (curto vertical recebe #Shorts e sai sem thumb; o longo ganha thumb do Codex).
 #   SEM_YT=1 só manda ao bot; SEM_BOT=1 simula o envio ao bot (teste).
@@ -25,12 +25,12 @@ TIT=$(head -1 "$E/legenda.txt" | cut -c1-90)
 [ "$W" -lt 1000 ] && TIT="$TIT #Shorts"
 URL=""
 if [ "${SEM_YT:-}" != 1 ]; then
-  CTX="imobviral (Radar Imobiliário): resumo do que os influenciadores do mercado imobiliário no YouTube disseram para corretores e donos de imobiliária (captação, venda, atendimento, gestão, marketing e IA), com a fonte de cada fato na tela e o Nei Maldaner comentando. Não é recomendação de investimento nem orientação jurídica. Curso gratuito de gestão de agentes de IA em https://inema.club. Não cite outros canais na descrição além dos influenciadores do vídeo."
+  CTX="imobviral (Radar Imobiliário): resumo do que os influenciadores do mercado imobiliário no YouTube disseram para corretores e donos de imobiliária (captação, venda, atendimento, gestão, marketing e IA), com a fonte de cada fato na tela e o Nei Maldaner comentando. Não é recomendação de investimento nem orientação jurídica. Curso gratuito de gestão de agentes de IA em https://arckhe. Não cite outros canais na descrição além dos influenciadores do vídeo."
   timeout 2400 "$HOME/projetos/yt-pubx/yt-pubx" publicar "$V" --canal lives1 --title "$TIT" --contexto "$CTX" \
       --contexto-arquivo "$E/legenda.txt" > "$PL" 2>&1
   URL=$(grep -o 'https://www.youtube.com/watch?v=[A-Za-z0-9_-]*\|https://youtu.be/[A-Za-z0-9_-]*' "$PL" | tail -1)
 fi
-if [ -n "$URL" ]; then ST="publicado no INEMA TDS (lives1): $URL"
+if [ -n "$URL" ]; then ST="publicado no ARCKHÉ AI (lives1): $URL"
 elif [ "${SEM_YT:-}" = 1 ]; then ST="(sem YouTube nesta rodada)"
 else ST="⚠ NÃO publicou no lives1: $(grep -h -i 'erro\|error\|quota\|limit' "$PL" | tail -1 | cut -c1-200)"; fi
 if [ -z "$URL" ]; then  # (Nei, 06/11/2026: aviso do YouTube no v3 só se der erro)
@@ -51,7 +51,7 @@ echo "$ST"
 # já publicado no YouTube. Horário: finviral 07:00, saudeviral 05:00, imobviral 08:00 (ou assim que pronto).
 # Pedidos do Nei em 22 e 24/10/2026. Falha aqui não derruba a rodada (o script avisa no bot).
 MP="$HOME/projetos/metricool-pub2/publicar_reel.sh"
-# Desligado em 10/11/2026: o Radar Viral agenda na marca Radar do metritds (IG+TikTok inema.club24). METRICOOL_PUB2=1 religa o @inemafuturos.
+# Desligado em 10/11/2026: o Radar Viral agenda na marca Radar do metritds (IG+TikTok arckhe24). METRICOOL_PUB2=1 religa o @inemafuturos.
 if [ -n "$URL" ] && [ -n "${METRICOOL_PUB2:-}" ] && [ "$W" -lt "$(ffprobe -v error -select_streams v:0 -show_entries stream=height -of csv=p=0 "$V")" ] && [ -x "$MP" ]; then
-  SEM_BOT="${SEM_BOT:-}" timeout 900 bash "$MP" imobviral "$V" "$E" "$URL" || echo "metricool: não agendou (ver ~/projetos/metricool-pub2/estado/imobviral/)"
+  SEM_BOT="${SEM_BOT:-}" timeout 900 bash "$MP" imobviral "$V" "$E" "$URL" || echo "metricool: não agendou (ver ~/projetos/metricool-pub2/estado/arckhe-imobviral/)"
 fi

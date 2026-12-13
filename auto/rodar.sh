@@ -4,13 +4,13 @@
 #   diario  = vídeos de ontem e anteontem ainda não usados (40–60 s)
 #   semanal = balanço da semana (7 dias até ontem), 90 s a 2 min   [sábado]
 # Teste: SEM_AVATAR=1 pula o HeyGen; SEM_BOT=1 só simula o envio (e não publica); SEM_LONGO=1 pula o longo.
-# Publica no YouTube INEMA TDS (lives1) e manda sempre ao bot v3 (auto/publicar.sh). Sáb/dom: + LONGO 16:9 (auto/longo.sh).
+# Publica no YouTube ARCKHÉ AI (lives1) e manda sempre ao bot v3 (auto/publicar.sh). Sáb/dom: + LONGO 16:9 (auto/longo.sh).
 #   domingo = a semana que passou + o que eles esperam para a próxima, ~90 s   [domingo]
 # Sempre manda algo ao bot v3: o vídeo (com o link do lives1), "sem pauta" ou "falhou em X".
 set -uo pipefail
 RAIZ="$(cd "$(dirname "$0")/.." && pwd)"
 MODO="${1:?modo: diario|semanal|domingo}"; DIA="${2:-$(date +%F)}"
-TX="${TX:-$HOME/projetos/output/imobviral/coleta/tx}"
+TX="${TX:-$HOME/projetos/output/arckhe-imobviral/coleta/tx}"
 MAXDUR="${MAXDUR:-7200}"   # até 2 h: os podcasts do setor (Mi Casa, DWV) passam de 75 min e a legenda do YouTube não gasta GPU
 BOT="$HOME/projetos/refazvideo/ferramentas/enviar_bot_v3.mjs"
 DRY=""; [ "${SEM_BOT:-}" = 1 ] && DRY=--dry-run
@@ -43,7 +43,7 @@ $1" || echo "falhou o envio do aviso"
 # máquina ocupada (a vaga não abriu a tempo, saída 75): avisa e sai limpo; a pauta não é marcada como usada
 ocupado() { avisar "máquina ocupada: $1 não pegou vaga a tempo (fila-vaga saiu 75); a pauta não foi usada" 0 ocupado; }
 
-AVISO_LONGO=""  # CTA é só o inema.club (Nei, 11/10/2026): nada de mandar para o vídeo longo / canal do YouTube
+AVISO_LONGO=""  # CTA é só o arckhe (Nei, 11/10/2026): nada de mandar para o vídeo longo / canal do YouTube
 INSTR_L=""
 case "$MODO" in
   diario)  DE=$(d -2); ATE=$(d -1); MAXV=10  # 1 por canal (resumo dos dez, Nei 13/10/2026)
@@ -183,7 +183,7 @@ else
   else [ "$?" = 75 ] && ocupado "a voz local/render da versão com foto"; avisar "falhou também a versão com foto (ver $LOG)"; fi
 fi
 
-# 5. publica no YouTube INEMA TDS (lives1) e manda SEMPRE ao bot v3 (autorizado pelo Nei em 10/10/2026)
+# 5. publica no YouTube ARCKHÉ AI (lives1) e manda SEMPRE ao bot v3 (autorizado pelo Nei em 10/10/2026)
 #    a versão com foto (avatar falhou) e os testes só vão ao bot
 SUG=""; [ -s "$ED/sugestao.txt" ] && SUG="
 Sugestão de influenciador: $(head -c 300 "$ED/sugestao.txt")"

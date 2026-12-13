@@ -1,6 +1,6 @@
 # Radar Inmobiliario (imobviral)
 
-[![Radar Inmobiliario](guia/assets/banner-es.jpg)](https://inematds.github.io/imobviral/guia/es/)
+[![Radar Inmobiliario](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-imobviral/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,12 +10,12 @@ El Radar Inmobiliario es un programa gratuito que revisa los videos de diez cana
 
 ## 📖 Guía de uso
 
-Guía completa (página de presentación e instrucciones paso a paso): **https://inematds.github.io/imobviral/guia/es/**
+Guía completa (página de presentación e instrucciones paso a paso): **https://linnoff88-dev.github.io/arckhe-imobviral/guia/es/**
 
 ## Empieza pegando este mensaje en tu IA
 
 ```text
-Lee el repositorio https://github.com/inematds/imobviral (README, CLAUDE.md, canais.json y auto/roteiro.md). Explícame en palabras sencillas qué hace y qué necesita para funcionar. No instales ni cambies nada hasta que te dé permiso.
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-imobviral (README, CLAUDE.md, canais.json y auto/roteiro.md). Explícame en palabras sencillas qué hace y qué necesita para funcionar. No instales ni cambies nada hasta que te dé permiso.
 ```
 
 ---
@@ -28,7 +28,7 @@ Lee el repositorio https://github.com/inematds/imobviral (README, CLAUDE.md, can
 4. 🤖 **Guion:** `auto/roteiro_ia.py` (por suscripción, con el motor configurado en `auto/ia.yaml`) escribe `base.md`, `roteiro.json` y `legenda.txt`.
 5. ⚙️ **Verificación:** `auto/checar.py` busca en la transcripción cada fragmento de `base.md`. Si la verificación falla dos veces, el video no sale. El script no compara lo que se dijo en su totalidad con el fragmento: esa revisión depende de la regla del guion y de quien ve el video.
 6. ⚙️ **Avatar y video:** el avatar se crea con `motor/avatar_heygen.sh` (estudio de HeyGen, por suscripción) y el video se genera cuadro por cuadro (`motor/gerar_cena.py`, `motor/compor_avatar.sh`).
-7. ⚙️ **Entrega:** `auto/publicar.sh` deja el video pendiente. El Radar Viral lo pasa a la cola de `yt-pub-x3` (la revisa cada 5 min), y `yt-pub-x3` lo publica en el próximo horario del canal INEMA TDS (07, 10, 12, 16 o 20 h).
+7. ⚙️ **Entrega:** `auto/publicar.sh` deja el video pendiente. El Radar Viral lo pasa a la cola de `yt-pub-x3` (la revisa cada 5 min), y `yt-pub-x3` lo publica en el próximo horario del canal ARCKHÉ AI (07, 10, 12, 16 o 20 h).
 8. 🤖 **Sábado y domingo:** además del video corto, sale uno largo en formato 16:9 (`auto/roteiro-longo.md` y `auto/longo.sh`).
 
 ```bash
@@ -41,21 +41,21 @@ touch edicoes/<edição>/SEGURAR                                # retiene la pub
 
 ## Instalación técnica
 
-Se probó en Linux el 12/12/2026. El programa usa otros proyectos públicos de INEMA, todos en `~/projetos/`.
+Se probó en Linux el 12/12/2026. El programa usa otros proyectos públicos de ARCKHÉ AI, todos en `~/projetos/`.
 
 | Para qué | Qué necesitas |
 |---|---|
 | Recopilación | `yt-dlp`, `ffmpeg`, `python3` |
-| Transcripción sin subtítulos | [inemavox](https://github.com/inematds/inemavox) (Whisper local, GPU) |
+| Transcripción sin subtítulos | [vox](https://github.com/linnoff88-dev/arckhe-vox) (Whisper local, GPU) |
 | Guion | `claude` o `codex` con la sesión iniciada en una cuenta con suscripción (`auto/ia.yaml`) |
 | Generación del video | Node + Playwright/Chromium en `motor/` |
-| Avatar y video largo | [explicavideos](https://github.com/inematds/explicavideos), con la sesión iniciada en el perfil de HeyGen y la pantalla virtual `:99` |
-| Versión con foto | [cardshorts](https://github.com/inematds/cardshorts) (voz local y música de fondo) |
-| Aviso en Telegram | [refazvideo](https://github.com/inematds/refazvideo) |
-| Publicación | [yt-pubx](https://github.com/inematds/yt-pubx). La cola `yt-pub-x3` y `radar-viral` están en la computadora de INEMA |
+| Avatar y video largo | [explicavideos](https://github.com/linnoff88-dev/explicavideos), con la sesión iniciada en el perfil de HeyGen y la pantalla virtual `:99` |
+| Versión con foto | [cardshorts](https://github.com/linnoff88-dev/cardshorts) (voz local y música de fondo) |
+| Aviso en Telegram | [refazvideo](https://github.com/linnoff88-dev/refazvideo) |
+| Publicación | [yt-pubx](https://github.com/linnoff88-dev/yt-pubx). La cola `yt-pub-x3` y `radar-viral` están en la computadora de ARCKHÉ AI |
 
 ```bash
-cd ~/projetos && git clone https://github.com/inematds/imobviral
+cd ~/projetos && git clone https://github.com/linnoff88-dev/arckhe-imobviral
 cd imobviral/motor && npm install playwright && npx playwright install chromium && cd ..
 SEM_BOT=1 VALIDAR=1 SEM_LONGO=1 SO_ROTEIRO=1 auto/rodar.sh semanal   # prueba: solo el guion, sin avatar ni envío
 tail -f edicoes/$(date +%F)-semanal-validacao/rodada.log

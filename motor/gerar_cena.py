@@ -125,7 +125,7 @@ TELA = {r"\bésse ú ésse\b": "SUS", r"\bcê bê ésse\b": "CBS", r"\bí bê é
         r"\bdê érre é\b": "DRE", r"\bcê ene pê jota\b": "CNPJ", r"\bcê érre cê\b": "CRC", r"\bcê éfe cê\b": "CFC",
         r"\béfe gê tê ésse\b": "FGTS", r"\bí pê í\b": "IPI", r"\bí cê ême ésse\b": "ICMS", r"\bispédi\b": "SPED",
         r"\bí tê bê í\b": "ITBI", r"\bí pê tê ú\b": "IPTU", r"\bcê érre ême\b": "CRM", r"\bí gê pê ême\b": "IGPM", r"\bvê gê vê\b": "VGV", r"\bí á\b": "IA",
-        r"\bméis\b": "MEIs", r"\bméi\b": "MEI", r"\bdás\b": "DAS", r"\binema ponto club\b": "inema.club", r"\binema club\b": "inema.club"}
+        r"\bméis\b": "MEIs", r"\bméi\b": "MEI", r"\bdás\b": "DAS", r"\binema ponto club\b": "arckhe", r"\binema club\b": "arckhe"}
 
 
 def chamada(hero):

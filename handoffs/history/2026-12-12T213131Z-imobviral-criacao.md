@@ -1,7 +1,7 @@
 # Criação do imobviral (radar imobiliário)
 
 ## Projeto e escopo
-`~/projetos/imobviral`, clone do advviral. Pedido do Nei (12/12/2026): criar o projeto, validar as fontes coladas por ele, fazer um vídeo e mandar no v3; "depois vamos publicar" no portal e no INEMA.VIBE e colocar no lives1.
+`~/projetos/imobviral`, clone do advviral. Pedido do Nei (12/12/2026): criar o projeto, validar as fontes coladas por ele, fazer um vídeo e mandar no v3; "depois vamos publicar" no portal e no ARCKHÉ AI.VIBE e colocar no lives1.
 
 ## Feito
 - Repo git local criado (sem remoto, sem push). Regras do nicho em `auto/roteiro.md`, `auto/roteiro-longo.md`, `auto/checar.py`.
@@ -11,10 +11,10 @@
 ## Próxima ação
 1. Ler `roteiro.json`, `base.md` e `checar.log` da edição.
 2. Se bom: mesma rodada com REUSAR_ROTEIRO=1 e sem SO_ROTEIRO, por `systemd-run --user` (DISPLAY=:99), que gera o avatar e manda só ao v3.
-3. Com ok do Nei: repo GitHub, guia, portal, INEMA.VIBE, entrada no `radar.json` (fila_x3 lives1) e timers das 07:00.
+3. Com ok do Nei: repo GitHub, guia, portal, ARCKHÉ AI.VIBE, entrada no `radar.json` (fila_x3 lives1) e timers das 07:00.
 
 ## Não fazer
-- Não publicar no lives1, portal ou INEMA.VIBE antes do ok do Nei no vídeo e nas fontes (decisão desta sessão, pela palavra "depois" do pedido).
+- Não publicar no lives1, portal ou ARCKHÉ AI.VIBE antes do ok do Nei no vídeo e nas fontes (decisão desta sessão, pela palavra "depois" do pedido).
 - Não editar `auto/rodar.sh` com rodada em execução. Não aceitar troca de plano do HeyGen.
 
 ## Perguntas-teste

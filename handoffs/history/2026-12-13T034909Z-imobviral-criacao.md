@@ -1,7 +1,7 @@
 # Handoff — 2026-12-13 — imobviral publicado; faltam PLAYBOOK e vídeo do guia
 
 ## Projeto e escopo
-`~/projetos/imobviral`, pedido do Nei: projeto novo, timer das 07:00 no lives1, portal e INEMA.VIBE.
+`~/projetos/imobviral`, pedido do Nei: projeto novo, timer das 07:00 no lives1, portal e ARCKHÉ AI.VIBE.
 
 ## Objetivo atual
 Publicação concluída. Resta completar as três visões (PLAYBOOK.md) e o vídeo explicativo do guia.
@@ -9,7 +9,7 @@ Publicação concluída. Resta completar as três visões (PLAYBOOK.md) e o víd
 ## Estado aceito
 - [confirmed] Repo público e guia PT/EN/ES no ar — evidência: teste: curl nas 3 URLs do guia → 200
 - [confirmed] Portal, busca e PRO enviados — evidência: portal 308ba09, inemabuscas 86fafad, inemapro-mono 6561736
-- [confirmed] Tópico no INEMA.VIBE https://t.me/c/3650752323/4637, MENU e INEMA.VIP 306 — evidência: log postagens.jsonl do telegramtopicosindex
+- [confirmed] Tópico no ARCKHÉ AI.VIBE https://t.me/c/3650752323/4637, MENU e ARCKHÉ AI.VIP 306 — evidência: log postagens.jsonl do telegramtopicosindex
 - [confirmed] Raiz do site redireciona para o guia — evidência: arquivo: index.html
 
 ## Proposto / tentado, não confirmado

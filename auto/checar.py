@@ -8,7 +8,7 @@ from pathlib import Path
 LONGO = "--longo" in sys.argv  # vídeo longo 16:9 (roteiro de gerar_cena_longo.py): outros limites + deixas dos shots
 args = [a for a in sys.argv[1:] if a != "--longo"]
 E = Path(args[0]).resolve()
-TX = Path(args[1] if len(args) > 1 else Path.home() / "projetos/output/imobviral/coleta/tx")
+TX = Path(args[1] if len(args) > 1 else Path.home() / "projetos/output/arckhe-imobviral/coleta/tx")
 erros = []
 
 
@@ -133,12 +133,12 @@ for f in F:
     fala = f.get("fala", "")
     if re.search(r"\b(tu|teu|tua|teus|tuas|ti|contigo|te prepara)\b", fala, re.I):
         erros.append(f"{f.get('id')}: trata por 'tu' (usar 'você'): {fala[:80]}")
-    if re.search(r"inema pro\b|v[ií]deo longo|inscrev|canal do youtube", fala, re.I):
-        erros.append(f"{f.get('id')}: CTA é só o inema.club (sem canal do YouTube nem vídeo longo): {fala[:80]}")
+    if re.search(r"arckhe pro\b|v[ií]deo longo|inscrev|canal do youtube", fala, re.I):
+        erros.append(f"{f.get('id')}: CTA é só o arckhe (sem canal do YouTube nem vídeo longo): {fala[:80]}")
 if not LONGO and F and R.get("hero") and any(F[0].get(k) for k in ("numero", "ficha", "caixa", "carimbo")):
     erros.append("f1 com numero/ficha/caixa/carimbo por cima do hero (o número já está no hero)")
-if F and "inema" not in F[-1].get("fala", "").lower():
-    erros.append("última fala sem CTA do inema")
+if F and "arckhe" not in F[-1].get("fala", "").lower():
+    erros.append("última fala sem CTA do arckhe")
 if "não é recomendação de investimento nem orientação jurídica" not in json.dumps(R, ensure_ascii=False).lower():
     erros.append("falta 'Não é recomendação de investimento nem orientação jurídica'")
 palavras = sum(len(f.get("fala", "").split()) for f in F)

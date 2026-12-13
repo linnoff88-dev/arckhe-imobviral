@@ -1,10 +1,10 @@
 # Handoff — 2026-12-12 — imobviral pronto para publicar; gh sem login
 
 ## Projeto e escopo
-`~/projetos/imobviral`, pedido do Nei: projeto novo, timer das 07:00 no lives1, portal e INEMA.VIBE. Também: `~/projetos/radar-viral`, `~/projetos/wifi`.
+`~/projetos/imobviral`, pedido do Nei: projeto novo, timer das 07:00 no lives1, portal e ARCKHÉ AI.VIBE. Também: `~/projetos/radar-viral`, `~/projetos/wifi`.
 
 ## Objetivo atual
-Criar o repo público inematds/imobviral, Pages, portal e tópico no INEMA.VIBE. Pronto = 3 URLs do guia em 200, push no portal e link do tópico.
+Criar o repo público linnoff88-dev/imobviral, Pages, portal e tópico no ARCKHÉ AI.VIBE. Pronto = 3 URLs do guia em 200, push no portal e link do tópico.
 
 ## Estado aceito
 - [confirmed] Timers das 07:00 ligados e nicho no Radar — evidência: commit 5304b07 e commit d6e621a do radar-viral
@@ -49,7 +49,7 @@ Criar o repo público inematds/imobviral, Pages, portal e tópico no INEMA.VIBE.
 - Publicação — parou em: gh repo create (remote origin já configurado em HTTPS; trocar para SSH) — falta: repo, Pages, portal, traduções no portal, VIBE, ~/projetos/wifi/projetos.md
 
 ## Próxima ação exata
-Com o gh logado: gh repo create público, Pages build_type=workflow, push por SSH, conferir 200, skill atualiza-portal, postar_topico.py no INEMA.VIBE com capa guia/assets/banner.jpg. Já aprovado pelo Nei.
+Com o gh logado: gh repo create público, Pages build_type=workflow, push por SSH, conferir 200, skill atualiza-portal, postar_topico.py no ARCKHÉ AI.VIBE com capa guia/assets/banner.jpg. Já aprovado pelo Nei.
 
 ## Mapa de retomada
 - `CLAUDE.md`

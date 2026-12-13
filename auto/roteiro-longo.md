@@ -1,6 +1,6 @@
 # Tarefa: roteiro do imobviral LONGO 16:9 ({MODO}, {DATA})
 
-Você monta o roteiro de um vídeo **16:9 de 5 a 7 minutos** do **imobviral**, para o canal INEMA TDS (lives1) no YouTube:
+Você monta o roteiro de um vídeo **16:9 de 5 a 7 minutos** do **imobviral**, para o canal ARCKHÉ AI (lives1) no YouTube:
 **"A semana explicada"**. O curto 9:16 da mesma rodada dá só o placar; este vídeo EXPLICA cada assunto: o que
 cada influenciador disse, o que isso quer dizer, o contexto e os números com fonte. O Nei (avatar) apresenta.
 Trabalhe só com os arquivos abaixo. Não use a internet nem outra API.
@@ -60,9 +60,9 @@ Um script confere cada trecho; se algum não estiver no transcript, o vídeo é 
 **Fecho (cz, 3 a 5 falas):**
 - Resumo em `bullets` (um item por capítulo).
 - Gancho de comentário: pergunta sobre o tema ("E você? … Comente aqui."), com `fonte` "<b>Não é recomendação de investimento nem orientação jurídica.</b> Resumo do que os influenciadores disseram, com a fonte de cada fato".
-- Última fala: CTA — ponte curta do tema para a IA + "Se prepare pra gestão de agentes de IA com o curso gratuito do inema
-  ponto club." O CTA é SEMPRE só o inema.club: não citar canal do YouTube, "inscreva-se" nem outro destino. Shots: `{"type":"media","src":"img/cta.jpg","calm":true,"label":"**inema.club** · gestão de agentes de IA"}`
-  e `keyword` "inema.club".
+- Última fala: CTA — ponte curta do tema para a IA + "Se prepare pra gestão de agentes de IA com o curso gratuito do arckhe
+  ponto club." O CTA é SEMPRE só o arckhe: não citar canal do YouTube, "inscreva-se" nem outro destino. Shots: `{"type":"media","src":"img/cta.jpg","calm":true,"label":"**arckhe** · gestão de agentes de IA"}`
+  e `keyword` "arckhe".
 
 **Shots — regras:**
 - `at` e todo `*_at` = DEIXA: trecho literal de 1 a 4 palavras da PRÓPRIA fala, só palavras comuns — nunca número,

@@ -1,10 +1,10 @@
 # Handoff — 2026-12-12 — imobviral: timers ligados, guia PT em conferência, falta publicar
 
 ## Projeto e escopo
-`~/projetos/imobviral`. Pedido do Nei: projeto novo, fontes validadas, vídeo no v3, timer das 07:00 no lives1, portal e INEMA.VIBE. Também tocado: `~/projetos/radar-viral`.
+`~/projetos/imobviral`. Pedido do Nei: projeto novo, fontes validadas, vídeo no v3, timer das 07:00 no lives1, portal e ARCKHÉ AI.VIBE. Também tocado: `~/projetos/radar-viral`.
 
 ## Objetivo atual
-Publicar repo, guia PT/EN/ES, portal e INEMA.VIBE. Pronto = push nos repos, 3 URLs do guia em 200 e tópico criado.
+Publicar repo, guia PT/EN/ES, portal e ARCKHÉ AI.VIBE. Pronto = push nos repos, 3 URLs do guia em 200 e tópico criado.
 
 ## Estado aceito
 - [confirmed] Vídeo e fontes aprovados pelo Nei; timers das 07:00 ligados — evidência: commit 5304b07
@@ -22,7 +22,7 @@ Publicar repo, guia PT/EN/ES, portal e INEMA.VIBE. Pronto = push nos repos, 3 UR
 - Post do VIBE usa `guia/assets/banner.jpg` como capa (a capa gerada dizia só "Imóveis em 3 minutos")
 
 ## Não fazer (restrições e travas)
-- Nenhuma API de modelo; tradução só pelo inema-traduz — fonte: ~/.claude/CLAUDE.md
+- Nenhuma API de modelo; tradução só pelo arckhe-traduz — fonte: ~/.claude/CLAUDE.md
 - Não mexer no Vercel; não remover nada no Telegram sem aprovação individual — fonte: ~/.claude/CLAUDE.md
 - Não usar a sessão do Telegram entre 23:20 e 23:55 — fonte: ~/.claude/skills/postar-telegram/SKILL.md
 - Não aceitar troca de plano do HeyGen; não editar .sh com rodada em execução — fonte: CLAUDE.md
@@ -61,7 +61,7 @@ Com a conferência aprovada: traduzir, rodar pronto-para-revisar.py, criar o rep
 ## Perguntas-teste
 1. Qual é a tarefa atual e o critério de pronto? → publicar guia, portal e VIBE — fonte: só nesta conversa — chave: `portal`
 2. Qual foi a última decisão e por quê? → botão principal assistir, por causa do revisor — fonte: guia/index.html — chave: `assistir`
-3. O que não pode mudar? → tradução só pelo inema-traduz — fonte: ~/.claude/CLAUDE.md — chave: `inema-traduz`
+3. O que não pode mudar? → tradução só pelo arckhe-traduz — fonte: ~/.claude/CLAUDE.md — chave: `arckhe-traduz`
 4. O que está pela metade? → versões EN/ES — fonte: README.md — chave: `EN`
 5. Qual é a próxima ação, por quê, e ela precisa de aprovação? → traduzir e publicar; já aprovado — fonte: só nesta conversa — chave: `traduzir`
 

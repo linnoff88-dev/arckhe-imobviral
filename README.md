@@ -1,6 +1,6 @@
 # Radar Imobiliário (imobviral)
 
-[![Radar Imobiliário](guia/assets/banner.jpg)](https://inematds.github.io/imobviral/guia/)
+[![Radar Imobiliário](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-imobviral/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,12 +10,12 @@ O Radar Imobiliário é um programa gratuito que lê os vídeos de dez canais do
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/imobviral/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-imobviral/guia/**
 
 ## Comece colando este pedido na sua IA
 
 ```text
-Leia o repositório https://github.com/inematds/imobviral (README, CLAUDE.md, canais.json e auto/roteiro.md). Me explique em linguagem simples o que ele faz e o que ele precisa para rodar. Não instale nem mude nada antes do meu sim.
+Leia o repositório https://github.com/linnoff88-dev/arckhe-imobviral (README, CLAUDE.md, canais.json e auto/roteiro.md). Me explique em linguagem simples o que ele faz e o que ele precisa para rodar. Não instale nem mude nada antes do meu sim.
 ```
 
 ---
@@ -28,7 +28,7 @@ Leia o repositório https://github.com/inematds/imobviral (README, CLAUDE.md, ca
 4. 🤖 **Roteiro:** `auto/roteiro_ia.py` (assinatura, motor em `auto/ia.yaml`) escreve `base.md`, `roteiro.json` e `legenda.txt`.
 5. ⚙️ **Conferência:** `auto/checar.py` procura na transcrição cada trecho do `base.md`. Reprovou duas vezes, o vídeo não sai. Ele não compara a fala inteira com o trecho: isso fica com a regra do roteiro e com quem assiste.
 6. ⚙️ **Avatar e vídeo:** `motor/avatar_heygen.sh` (estúdio HeyGen, assinatura) e o render quadro a quadro (`motor/gerar_cena.py`, `motor/compor_avatar.sh`).
-7. ⚙️ **Entrega:** `auto/publicar.sh` deixa o vídeo pendente; o Radar Viral (a cada 5 min) leva à fila do `yt-pub-x3`, que publica no próximo horário do canal INEMA TDS (07, 10, 12, 16 ou 20 h).
+7. ⚙️ **Entrega:** `auto/publicar.sh` deixa o vídeo pendente; o Radar Viral (a cada 5 min) leva à fila do `yt-pub-x3`, que publica no próximo horário do canal ARCKHÉ AI (07, 10, 12, 16 ou 20 h).
 8. 🤖 **Sábado e domingo:** além do curto, sai o longo 16:9 (`auto/roteiro-longo.md` e `auto/longo.sh`).
 
 ```bash
@@ -41,21 +41,21 @@ touch edicoes/<edição>/SEGURAR                                # segura a publi
 
 ## Instalação técnica
 
-Testado em Linux, em 12/12/2026. Não é um app isolado: ele usa outros projetos públicos do INEMA, todos em `~/projetos/`.
+Testado em Linux, em 12/12/2026. Não é um app isolado: ele usa outros projetos públicos do ARCKHÉ AI, todos em `~/projetos/`.
 
 | Precisa para | O quê |
 |---|---|
 | Coleta | `yt-dlp`, `ffmpeg`, `python3` |
-| Transcrição sem legenda | [inemavox](https://github.com/inematds/inemavox) (Whisper local, GPU) |
+| Transcrição sem legenda | [vox](https://github.com/linnoff88-dev/arckhe-vox) (Whisper local, GPU) |
 | Roteiro | `claude` ou `codex` logado na assinatura (`auto/ia.yaml`) |
 | Render | Node + Playwright/Chromium em `motor/` |
-| Avatar e longo | [explicavideos](https://github.com/inematds/explicavideos), com o perfil do HeyGen logado e tela virtual `:99` |
-| Versão com foto | [cardshorts](https://github.com/inematds/cardshorts) (voz local e trilha) |
-| Aviso no Telegram | [refazvideo](https://github.com/inematds/refazvideo) |
-| Publicação | [yt-pubx](https://github.com/inematds/yt-pubx); a fila `yt-pub-x3` e o `radar-viral` são da máquina do INEMA |
+| Avatar e longo | [explicavideos](https://github.com/linnoff88-dev/explicavideos), com o perfil do HeyGen logado e tela virtual `:99` |
+| Versão com foto | [cardshorts](https://github.com/linnoff88-dev/cardshorts) (voz local e trilha) |
+| Aviso no Telegram | [refazvideo](https://github.com/linnoff88-dev/refazvideo) |
+| Publicação | [yt-pubx](https://github.com/linnoff88-dev/yt-pubx); a fila `yt-pub-x3` e o `radar-viral` são da máquina do ARCKHÉ AI |
 
 ```bash
-cd ~/projetos && git clone https://github.com/inematds/imobviral
+cd ~/projetos && git clone https://github.com/linnoff88-dev/arckhe-imobviral
 cd imobviral/motor && npm install playwright && npx playwright install chromium && cd ..
 SEM_BOT=1 VALIDAR=1 SEM_LONGO=1 SO_ROTEIRO=1 auto/rodar.sh semanal   # teste: só o roteiro, sem avatar nem envio
 tail -f edicoes/$(date +%F)-semanal-validacao/rodada.log

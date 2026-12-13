@@ -1,10 +1,10 @@
 # Handoff — 2026-12-12 — imobviral aprovado, timers das 07:00 ligados; falta publicar o projeto
 
 ## Projeto e escopo
-`~/projetos/imobviral`, clone do advviral para corretores e donos de imobiliária. Pedido do Nei: criar o projeto, validar as fontes, vídeo no v3, depois publicar no portal e no INEMA.VIBE e colocar no lives1. Também tocado: `~/projetos/radar-viral`.
+`~/projetos/imobviral`, clone do advviral para corretores e donos de imobiliária. Pedido do Nei: criar o projeto, validar as fontes, vídeo no v3, depois publicar no portal e no ARCKHÉ AI.VIBE e colocar no lives1. Também tocado: `~/projetos/radar-viral`.
 
 ## Objetivo atual
-Publicar o projeto: repo GitHub, guia PT/EN/ES, portal e INEMA.VIBE. Pronto = push nos repos, guia respondendo 200 e tópico no INEMA.VIBE.
+Publicar o projeto: repo GitHub, guia PT/EN/ES, portal e ARCKHÉ AI.VIBE. Pronto = push nos repos, guia respondendo 200 e tópico no ARCKHÉ AI.VIBE.
 
 ## Estado aceito
 - [confirmed] Vídeo de validação enviado ao v3 (msg 3461) e aprovado pelo Nei ("ok aprovado") — evidência: arquivo: CLAUDE.md
@@ -22,7 +22,7 @@ Publicar o projeto: repo GitHub, guia PT/EN/ES, portal e INEMA.VIBE. Pronto = pu
 - Horário de publicação é do x3 (07, 10, 12, 16, 20 h no lives1); 07:00 é o início da geração
 
 ## Não fazer (restrições e travas)
-- Nenhuma API de modelo; tradução só pelo inema-traduz — fonte: ~/.claude/CLAUDE.md
+- Nenhuma API de modelo; tradução só pelo arckhe-traduz — fonte: ~/.claude/CLAUDE.md
 - Não aceitar troca de plano do HeyGen; não editar .sh com rodada em execução — fonte: CLAUDE.md
 - Não mexer no Vercel; não remover nada no Telegram sem aprovação individual — fonte: ~/.claude/CLAUDE.md
 - Não repetir o comando em lote negado pelo Nei nesta sessão (ensaio do radar com rm -rf); foi refeito em passos menores — fonte: só nesta conversa
@@ -49,7 +49,7 @@ Publicar o projeto: repo GitHub, guia PT/EN/ES, portal e INEMA.VIBE. Pronto = pu
 - Adiado: PLAYBOOK.md
 
 ## Pela metade
-- Publicação do projeto — parou em: guia ainda não escrito — falta: repo inematds/imobviral, capa, banners, guia PT/EN/ES, READMEs en/es, portal, INEMA.VIBE, linha em ~/projetos/wifi/projetos.md
+- Publicação do projeto — parou em: guia ainda não escrito — falta: repo linnoff88-dev/imobviral, capa, banners, guia PT/EN/ES, READMEs en/es, portal, ARCKHÉ AI.VIBE, linha em ~/projetos/wifi/projetos.md
 
 ## Próxima ação exata
 Gerar guia pelo modelo ~/projetos/confere-link/guia e publicar; o Nei já aprovou depois de ler essa lista.

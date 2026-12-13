@@ -1,6 +1,6 @@
 # Tarefa: roteiro do imobviral ({MODO}, {DATA})
 
-Você monta o roteiro de um vídeo 9:16 do **imobviral**: o que os influenciadores do mercado imobiliário no YouTube disseram (captação, venda, atendimento, gestão de imobiliária, marketing, crédito, tecnologia e IA) e que serve para o trabalho de **corretores de imóveis e donos ou gestores de imobiliária**, com números grandes, fonte na tela, o Nei comentando e CTA do inema.club no fim. Trabalhe só com os arquivos abaixo. Não use a internet nem outra API.
+Você monta o roteiro de um vídeo 9:16 do **imobviral**: o que os influenciadores do mercado imobiliário no YouTube disseram (captação, venda, atendimento, gestão de imobiliária, marketing, crédito, tecnologia e IA) e que serve para o trabalho de **corretores de imóveis e donos ou gestores de imobiliária**, com números grandes, fonte na tela, o Nei comentando e CTA do arckhe no fim. Trabalhe só com os arquivos abaixo. Não use a internet nem outra API.
 
 ## Entrada
 - Pasta da edição: `{ED}`. Escreva nela apenas os arquivos pedidos.
@@ -27,9 +27,9 @@ Uma tabela com as colunas `| Número usado | Quem disse | Vídeo | Data | Trecho
 
 ### 2. `{ED}/roteiro.json`
 Mesmo formato da edição de referência:
-- `marca`: "INEMA · RADAR IMOBILIÁRIO".
+- `marca`: "ARCKHÉ AI · RADAR IMOBILIÁRIO".
 - `selo`: período, por exemplo "YOUTUBE · 09/10" ou "YOUTUBE · 03 A 08/10".
-- `avatar`: `{"img": "img/avatar-teste.jpg", "tag": "<b>NEI MALDANER</b> · INEMA"}`.
+- `avatar`: `{"img": "img/avatar-teste.jpg", "tag": "<b>NEI MALDANER</b> · ARCKHÉ AI"}`.
 - `hero` é o quadro 0. Leva:
   - a data `{DATA_BR}` com o dia da semana;
   - o tema;
@@ -57,14 +57,14 @@ Regras das `falas`:
 - **Texto falado (`fala`), no tom do Nei:**
   - Tratar por "você" (nunca "tu", "teu", "te prepara"; o Nei pediu em 10/10/2026), frases curtas.
   - Escrever TODOS os números e anos por extenso, sem algarismo: "sete vírgula sete por cento", "dois mil e vinte e oito".
-  - Siglas lidas como se fala ("í á" para IA, "cê érre ême" para CRM, "í tê bê í" para ITBI, "í pê tê ú" para IPTU, "efe gê tê ésse" para FGTS; Creci, Cofeci e Selic se leem como palavra). Endereço do governo se fala sem "ponto": "consumidor gov bê érre", "gov bê érre" (nunca "consumidor ponto gov ponto bê erre"; o Nei reprovou em 13/10/2026). Na tela (`caixa`, `fonte`) continua "consumidor.gov.br". O CTA "inema ponto club" não muda. Sem emoji.
+  - Siglas lidas como se fala ("í á" para IA, "cê érre ême" para CRM, "í tê bê í" para ITBI, "í pê tê ú" para IPTU, "efe gê tê ésse" para FGTS; Creci, Cofeci e Selic se leem como palavra). Endereço do governo se fala sem "ponto": "consumidor gov bê érre", "gov bê érre" (nunca "consumidor ponto gov ponto bê erre"; o Nei reprovou em 13/10/2026). Na tela (`caixa`, `fonte`) continua "consumidor.gov.br". O CTA "arckhe ponto club" não muda. Sem emoji.
 - **`em` (âncora):** uma palavra comum que está na fala, nunca um número.
 - **Penúltima fala:** gancho de comentário. É uma pergunta que chama a pessoa a contar onde ela está e como é aí (Nei, 13/10/2026): "De que cidade você está assistindo? Você é corretor ou tem imobiliária? Como está o mercado aí? Comente aqui" (adapte ao tema: captação, atendimento, crédito, locação), com `"limpa": true`. A `fonte` dela é "<b>Não é recomendação de investimento nem orientação jurídica.</b> Resumo do que os influenciadores disseram, com a fonte de cada fato".
 - **Última fala:** CTA com `fundo` "img/cta.jpg" e `"limpa": true`.
-  - Fala: uma ponte curta do tema para a IA, mais "Você pode aprender isso no inema ponto club, com cursos gratuitos." (Nei, 13/10/2026: o CTA diz que dá pra APRENDER no inema.club)
-  - O CTA é SEMPRE só o inema.club: não citar canal do YouTube, INEMA TIA, "vídeo longo", "se inscreva" nem outro destino.
+  - Fala: uma ponte curta do tema para a IA, mais "Você pode aprender isso no arckhe ponto club, com cursos gratuitos." (Nei, 13/10/2026: o CTA diz que dá pra APRENDER no arckhe)
+  - O CTA é SEMPRE só o arckhe: não citar canal do YouTube, ARCKHÉ AI TIA, "vídeo longo", "se inscreva" nem outro destino.
   - `hero` igual ao da referência (GESTÃO DE / AGENTES DE IA / img/cta.jpg).
-  - `caixa` tipo cta com "INEMA.CLUB".
+  - `caixa` tipo cta com "ARCKHÉ AI".
 - **Mercado imobiliário (regras duras):**
   - Relatar e atribuir sempre ("segundo ele", "ela explica"). Nunca vira conselho do Nei.
   - Método de venda é a opinião de quem falou: diga "ele defende", "na conta dele". Nada de promessa de ganho, comissão garantida ou "venda todo dia".
